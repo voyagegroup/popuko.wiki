@@ -1,3 +1,5 @@
+This place is to store FAQs that are not elevated to `README.md` in the repository root.
+
 ## Can I change the branch name for Auto-Merging?
 
 A. Please await to resolve https://github.com/voyagegroup/popuko/issues/99

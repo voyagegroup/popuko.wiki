@@ -5,7 +5,7 @@ This application provides some useful REST APIs. These are experimental/unstable
 - Origin: your bot host name.
 - Body: A response format is JSON which follows [IETF RFC 7159](https://tools.ietf.org/html/rfc7159).
 
-## APIs
+## Experimental APIs (`v0`)
 
 ### Get the auto merge queue information
 
